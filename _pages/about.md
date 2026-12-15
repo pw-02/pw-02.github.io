@@ -19,11 +19,7 @@ social: false
 
 I am a Ph.D. candidate in Computer Science and Engineering at the University of Nevada, Reno, working at the intersection of **machine learning systems, distributed computing, and high-performance computing**.
 
-My research investigates the systems-level bottlenecks that constrain modern AI workloads: memory capacity, data movement, computational graph execution, and dynamic resource allocation.
-
-I design and build systems that rethink how computation, memory, and accelerator resources are organised, scheduled, and shared. My work spans elastic LLM serving, shared training data infrastructure, and scalable cryptographic proof generation for machine learning.
-
-My current focus is on execution systems for stateful AI workloads, including how multi-stage agentic workflows can exploit transient resources in shared HPC environments.
+My research focuses on designing and building systems that address the computational, memory and data movement bottlenecks underlying modern AI workloads. I am particularly interested in how execution architectures and resource management can improve performance and scalability in shared, heterogeneous computing environments.
 
 <section class="research-directions" aria-labelledby="research-directions-heading">
   <div class="research-directions-heading">
@@ -32,7 +28,6 @@ My current focus is on execution systems for stateful AI workloads, including ho
     </div>
     <a href="{{ '/research/' | relative_url }}">Selected projects &rarr;</a>
   </div>
-  <p>My interests span distributed systems, high-performance computing and the computational infrastructure underlying modern AI, with an emphasis on execution architectures, memory and resource management.</p>
   <div class="home-focus-grid">
     <div class="home-focus-item home-focus-featured">
       <h3>Distributed execution &amp; agentic systems</h3>
