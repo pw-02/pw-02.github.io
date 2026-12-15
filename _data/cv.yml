@@ -18,9 +18,9 @@
       institution: Intelligent Data and Systems Lab, University of Nevada, Reno
       year: 07/2021 – Present
       description:
-        - "<strong>OPSERVE:</strong> Built a malleable LLM serving system that combines persistent and transient GPU workers in batch-scheduled HPC environments, dynamically adapting prefill/decode capacity and preserving completed prefill state through shared KV storage. In evaluated workloads, OPSERVE reduced p95 end-to-end latency by 1.5–2.1× under sustainable load and by up to 14.3× under overload. Accepted to AIonHPC @ SC26, 2026."
-        - "<strong>BatchFlow:</strong> Built a distributed data-pipeline service for multi-job training that dynamically allocates shared data workers and cache capacity using online profiling and benefit-aware scheduling. A PyTorch-compatible prototype evaluated on AWS improved aggregate training throughput by up to 3.8× and cost efficiency by up to 2.1×. Accepted to SC26, 2026."
-        - "<strong>zkInfer:</strong> Designed a distributed proof-serving architecture for verifiable ML that decomposes inference into independently executable zero-knowledge proving jobs with resource-aware scheduling, memory-aware admission, and reusable proving artifacts. In evaluated workloads, decomposition reduced latency by up to 5.6× on one worker and distributed execution by up to 69×, while reducing peak per-machine memory by up to 48×."
+        - "<strong>OPSERVE:</strong> Built a malleable LLM serving system that combines persistent and transient GPU workers in batch-scheduled HPC environments, dynamically adapting prefill/decode capacity and preserving completed prefill state through shared KV storage. In evaluated workloads, OPSERVE reduced p95 end-to-end latency by 1.5–2.1× under sustainable load and by up to 14.3× under overload. AIonHPC @ SC26, 2026."
+        - "<strong>BatchFlow:</strong> Built a distributed data-pipeline service for multi-job training that dynamically allocates shared data workers and cache capacity using online profiling and benefit-aware scheduling. A PyTorch-compatible prototype evaluated on AWS improved aggregate training throughput by up to 3.8× and cost efficiency by up to 2.1×. SC26, 2026."
+        - "<strong>zkInfer:</strong> Developed a framework for partitioning neural network computation graphs into independently provable subgraphs. Evaluated partition granularity and operator grouping using Halo2 and EZKL. Operator-level partitioning reduced aggregate proving time by up to 5.2× and peak memory consumption by up to 71.3× relative to monolithic proving, even under sequential execution. Accepted as a poster paper at ACM SAC 2027, DADS Track."
         - "<strong>HDRFS:</strong> Contributed machine-learning and data-pipeline work for multimodal wildland-fire sensor data as part of the NSF EPSCoR Harnessing the Data Revolution for Fire Science project, and presented research at annual project meetings over the past three years."
     - title: Ph.D. Research Intern
       institution: Nokia Bell Labs, Stuttgart, Germany
@@ -33,8 +33,9 @@
 - title: Publications
   type: list
   contents:
-    - "Patrick Watters, Xiaolong Ma, Syed Zawad, Jingyuan Zhang, Yue Cheng, Lei Yang, Feng Yan. “BatchFlow: Benefit-Aware Data Pipeline Allocation and Batch Reuse for Multi-Job Training.” SC26, 2026. Accepted, to appear."
-    - "Patrick Watters, Xiaolong Ma, Harry Yu, Ian Foster, Michael Papka, Lei Yang, Feng Yan, Rajkumar Kettimuthu. “OPSERVE: Opportunistic LLM Inference over Fragmented GPU Capacity in HPC Systems.” AIonHPC @ SC26, 2026. Accepted, to appear."
+    - "Patrick Watters, Paarijaat Aditya, Manohar Vanga, Lei Yang, Feng Yan. “zkInfer: Fine-Grained Partitioning for Scalable Zero-Knowledge Machine Learning Inference.” ACM SAC 2027, DADS Track. Accepted poster paper."
+    - "Patrick Watters, Xiaolong Ma, Syed Zawad, Jingyuan Zhang, Yue Cheng, Lei Yang, Feng Yan. “BatchFlow: Benefit-Aware Data Pipeline Allocation and Batch Reuse for Multi-Job Training.” SC26, 2026."
+    - "Patrick Watters, Xiaolong Ma, Harry Yu, Ian Foster, Michael Papka, Lei Yang, Feng Yan, Rajkumar Kettimuthu. “OPSERVE: Opportunistic LLM Inference over Fragmented GPU Capacity in HPC Systems.” AIonHPC @ SC26, 2026."
 
 - title: Industry Experience
   type: time_table

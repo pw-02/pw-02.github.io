@@ -37,8 +37,8 @@ I am especially interested in emerging systems challenges in **agentic AI, effic
   </div>
 
   <div class="home-focus-item">
-    <h3>Distributed &amp; verifiable AI systems</h3>
-    <p>Exploring scalable coordination and execution for distributed and verifiable machine learning workloads.</p>
+    <h3>Verifiable machine learning</h3>
+    <p>Investigating model partitioning and resource-efficient zero-knowledge proof generation for scalable, verifiable machine learning inference.</p>
   </div>
 </div>
 
