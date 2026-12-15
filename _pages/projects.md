@@ -69,28 +69,28 @@ Selected research projects, ongoing work, and systems contributions.
 <div class="research-project">
   <div class="research-project-header">
     <div>
-      <span class="research-kicker">Verifiable ML · distributed systems · zero knowledge</span>
+      <span class="research-kicker">Zero-knowledge ML · model partitioning · proving efficiency</span>
       <h3>zkInfer</h3>
-      <p class="research-project-subtitle">A distributed system for scalable zero-knowledge proofs of machine learning inference</p>
+      <p class="research-project-subtitle">Fine-Grained Partitioning for Scalable Zero-Knowledge Machine Learning Inference</p>
     </div>
   </div>
 
   <p>
-    Zero-knowledge machine learning can make outsourced inference verifiable without exposing sensitive model or intermediate state, but proof generation can be dramatically more expensive and memory-intensive than ordinary inference.
+    Zero-knowledge machine learning (zkML) enables verifiable inference, but proof generation incurs substantial computational and memory costs that limit its scalability.
   </p>
 
   <p>
-    zkInfer approaches proof generation as a distributed systems problem. It decomposes a model inference into independently executable proving jobs, binds adjacent partitions with cryptographic commitments, and schedules those jobs across prover machines using runtime and memory estimates. Compiled circuits and proving keys are reused across requests to avoid repeating expensive setup work.
+    zkInfer partitions neural network computation graphs into independently provable subgraphs and investigates how partition granularity and operator grouping affect proving performance. Across MobileNetV2, NanoGPT, and TinyBERT, operator-level partitioning achieves the best proving performance among the evaluated strategies, even under sequential execution.
   </p>
 
   <div class="research-results">
-    <div><strong>69×</strong><span>lower end-to-end latency than monolithic proving in the evaluated distributed configuration</span></div>
-    <div><strong>48×</strong><span>lower peak per-machine memory in the reported experiments</span></div>
-    <div><strong>5.6×</strong><span>lower latency from decomposition alone on a single prover worker</span></div>
+    <div><strong>5.2×</strong><span>reduction in aggregate proving time compared with monolithic proving, up to</span></div>
+    <div><strong>71.3×</strong><span>reduction in peak memory consumption compared with monolithic proving, up to</span></div>
+    <div><strong>Scalable</strong><span>proof generation for models exceeding monolithic memory limits</span></div>
   </div>
 
   <div class="research-tags">
-    <span>zkML</span><span>ZK-SNARKs</span><span>distributed proving</span><span>resource-aware scheduling</span><span>Halo2 / EZKL</span>
+    <span>zkML</span><span>model partitioning</span><span>verifiable inference</span><span>Halo2 / EZKL</span>
   </div>
+  <p>ACM SAC 2027 · DADS Track · Accepted poster paper</p>
 </div>
-
