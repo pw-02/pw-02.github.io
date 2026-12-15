@@ -7,7 +7,29 @@ nav: true
 nav_order: 2
 ---
 
-My research explores how execution, memory, and resource management can be co-designed to improve the performance and scalability of AI systems. The projects below address bottlenecks in inference serving, training data pipelines, and cryptographic proof generation.
+My research focuses on the execution and resource-management infrastructure underlying modern AI, from stateful distributed workflows and elastic inference to training data systems and verifiable computation. A recurring theme is how to exploit available computation and memory more effectively under changing workload demands and resource constraints.
+
+<section class="research-project research-ongoing" aria-labelledby="agentic-research-heading">
+  <div class="research-project-header">
+    <div>
+      <span class="research-kicker">Ongoing research · Agentic AI · HPC</span>
+      <h3 id="agentic-research-heading">Distributed execution systems for agentic AI</h3>
+      <p class="research-project-subtitle">Opportunistic execution of stateful AI workflows on temporarily idle supercomputing resources</p>
+    </div>
+  </div>
+  <p>Agentic workloads extend beyond individual model inference requests: they can involve iterative reasoning, tool execution, stateful interactions and dependent computation stages. These workloads raise new systems questions when deployed on batch-scheduled HPC infrastructure, where unused resources may be available intermittently and reclaimed by queued jobs.</p>
+  <p>My ongoing research explores how distributed execution architectures can exploit this transient capacity while accommodating workflow dependencies, changing resource availability and heterogeneous execution requirements. I am particularly interested in scheduling across inference and tool-execution stages, preserving workflow state across worker lifetimes, and adapting execution to resource reclamation.</p>
+  <div class="research-questions">
+    <div><strong>Execution &amp; scheduling</strong><span>How should dependent workflow stages be placed and scheduled as resources become available?</span></div>
+    <div><strong>State &amp; resilience</strong><span>How can useful intermediate state survive worker removal and execution resume elsewhere?</span></div>
+    <div><strong>Resource efficiency</strong><span>How can fragmented capacity be exploited while respecting primary HPC workloads?</span></div>
+  </div>
+  <div class="research-tags">
+    <span>agentic workflows</span><span>elastic execution</span><span>distributed scheduling</span><span>state management</span><span>HPC</span>
+  </div>
+</section>
+
+<h2 class="research-section-title">Selected research projects</h2>
 
 <div class="research-project">
   <div class="research-project-header">
