@@ -8,7 +8,7 @@ subtitle: Systems research for scalable AI · High-performance and distributed c
 
 profile:
   align: right
-  image: headshot.jpg
+  image: PolishedCorporateHeadshot.png
   image_circular: false
 
 news: false
