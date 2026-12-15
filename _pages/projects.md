@@ -7,7 +7,7 @@ nav: true
 nav_order: 2
 ---
 
-Selected research projects, ongoing work, and systems contributions.
+My research explores how execution, memory, and resource management can be co-designed to improve the performance and scalability of AI systems. The projects below address bottlenecks in inference serving, training data pipelines, and cryptographic proof generation.
 
 <div class="research-project">
   <div class="research-project-header">
@@ -19,11 +19,11 @@ Selected research projects, ongoing work, and systems contributions.
   </div>
 
   <p>
-    Batch-scheduled supercomputers can leave substantial GPU capacity temporarily unused when free resources do not match the requirements of queued jobs. OPSERVE explores how LLM inference can turn that fragmented capacity into useful serving capacity without assuming the resources will remain available.
+    Batch schedulers allocate GPUs according to the resource requirements of queued jobs, leaving fragmented capacity that conventional long-running inference services cannot reliably exploit. OPSERVE investigates how to expose this volatile capacity to latency-sensitive LLM inference without treating transient GPUs as persistent serving resources.
   </p>
 
   <p>
-    The system combines a stable pool of persistent workers with opportunistically acquired transient workers. It adapts workers between colocated, prefill-only, and decode-only roles as both workload demand and resource availability change, while a shared KV-cache layer preserves completed prefill state when transient workers are reclaimed.
+    OPSERVE combines persistent and transient GPU workers in an elastic serving architecture. It dynamically reconfigures workers between colocated, prefill-only, and decode-only execution to adapt to changing demand and GPU availability. A shared KV-cache layer decouples completed prefill state from individual worker lifetimes, allowing that state to survive resource reclamation. The central systems challenge is to balance inference-stage capacity while preserving reusable state under volatile resource availability.
   </p>
 
   <div class="research-results">
@@ -48,11 +48,11 @@ Selected research projects, ongoing work, and systems contributions.
   </div>
 
   <p>
-    Modern training jobs can stall not because accelerators are slow, but because data retrieval and preprocessing cannot supply mini-batches quickly enough. The problem becomes harder when multiple jobs compete for shared CPU, storage, memory, and network resources.
+    Training throughput depends on the rate at which input pipelines can deliver prepared mini-batches to accelerators. Concurrent jobs introduce contention across CPU preprocessing, storage I/O, network bandwidth, and memory, making independent per-job data pipelines an inefficient way to provision shared resources.
   </p>
 
   <p>
-    BatchFlow treats data preparation as a shared cluster service. It uses online profiling to direct a finite pool of data workers toward the jobs that benefit most, while coordinating prefetching and cache management so prepared mini-batches can be reused across concurrent jobs.
+    BatchFlow moves data preparation into a shared cluster service and uses online profiling to estimate the throughput benefit of allocating additional data workers to individual jobs. Benefit-aware scheduling coordinates worker allocation with prefetching and cache management, enabling reuse of prepared mini-batches across concurrent training jobs and reducing redundant data-path work. The design targets the coupling between input-pipeline throughput, resource allocation, and accelerator utilisation.
   </p>
 
   <div class="research-results">
@@ -76,11 +76,11 @@ Selected research projects, ongoing work, and systems contributions.
   </div>
 
   <p>
-    Zero-knowledge machine learning (zkML) enables verifiable inference, but proof generation incurs substantial computational and memory costs that limit its scalability.
+    In zero-knowledge machine learning (zkML), neural network computations are encoded as arithmetic circuits. Monolithic circuit construction and proof generation impose substantial computational and peak-memory costs, limiting the model sizes that can be proved on available hardware.
   </p>
 
   <p>
-    zkInfer partitions neural network computation graphs into independently provable subgraphs and investigates how partition granularity and operator grouping affect proving performance. Across MobileNetV2, NanoGPT, and TinyBERT, operator-level partitioning achieves the best proving performance among the evaluated strategies, even under sequential execution.
+    zkInfer represents model execution as a directed acyclic graph of operators and tensor dependencies, partitioning the topologically ordered operators into independently provable arithmetic circuits using EZKL and Halo2. It systematically examines the trade-off between circuit granularity and the number of proofs, comparing operator-count and prover-time-aware partitioning. Across MobileNetV2, NanoGPT, and TinyBERT, operator-level decomposition yields the best aggregate proving time and peak memory among the evaluated strategies, even with sequential execution. Profiling individual operators alone does not reliably predict the cost of combined circuits.
   </p>
 
   <div class="research-results">
