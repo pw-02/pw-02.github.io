@@ -28,31 +28,27 @@ My current focus is on execution systems for stateful AI workloads, including ho
 <section class="research-directions" aria-labelledby="research-directions-heading">
   <div class="research-directions-heading">
     <div>
-      <span class="research-kicker">Research agenda</span>
-      <h2 id="research-directions-heading">Current research</h2>
+      <h2 id="research-directions-heading">Research interests</h2>
     </div>
-    <a href="{{ '/research/' | relative_url }}">Explore research &rarr;</a>
+    <a href="{{ '/research/' | relative_url }}">Selected projects &rarr;</a>
   </div>
+  <p>My interests span distributed systems, high-performance computing and the computational infrastructure underlying modern AI, with an emphasis on execution architectures, memory and resource management.</p>
   <div class="home-focus-grid">
     <div class="home-focus-item home-focus-featured">
-      <span class="research-kicker">01 / Ongoing direction</span>
-      <h3>Distributed systems for agentic AI on HPC</h3>
-      <p>Exploring how stateful, multi-stage agentic workflows can execute on temporarily idle HPC resources. Key questions include dependency-aware scheduling, elastic execution, state persistence and recovery when compute capacity is reclaimed.</p>
+      <h3>Distributed execution &amp; agentic systems</h3>
+      <p>Stateful workflow execution, dependency-aware scheduling, transient compute resources and elastic execution on HPC infrastructure.</p>
     </div>
     <div class="home-focus-item">
-      <span class="research-kicker">02 / Inference</span>
-      <h3>Elastic LLM serving</h3>
-      <p>Prefill–decode disaggregation, KV-cache management, and dynamic accelerator allocation under fluctuating demand and fragmented GPU capacity.</p>
+      <h3>AI inference systems</h3>
+      <p>Disaggregated execution, KV-cache management and dynamic accelerator allocation.</p>
     </div>
     <div class="home-focus-item">
-      <span class="research-kicker">03 / Training</span>
-      <h3>Distributed ML infrastructure</h3>
-      <p>Shared data paths, online resource profiling, mini-batch reuse and contention-aware scheduling to improve accelerator utilisation.</p>
+      <h3>Distributed ML systems</h3>
+      <p>Data movement, shared execution pipelines, resource contention and computational efficiency.</p>
     </div>
     <div class="home-focus-item">
-      <span class="research-kicker">04 / Verifiable computation</span>
-      <h3>Efficient zero-knowledge ML</h3>
-      <p>Computational graph partitioning, arithmetic circuit decomposition and the computation–memory trade-offs of cryptographic proof generation.</p>
+      <h3>Verifiable computation</h3>
+      <p>Computational graph decomposition, cryptographic computation and memory-efficient proof generation.</p>
     </div>
   </div>
 </section>
