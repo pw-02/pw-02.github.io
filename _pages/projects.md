@@ -9,19 +9,17 @@ nav_order: 2
 
 My research focuses on the execution and resource-management infrastructure underlying modern AI, from stateful distributed workflows and elastic inference to training data systems and verifiable computation. A recurring theme is how to exploit available computation and memory more effectively under changing workload demands and resource constraints.
 
-<section class="research-project research-ongoing" aria-labelledby="agentic-research-heading">
+<div class="research-project" aria-labelledby="agentic-research-heading">
   <div class="research-project-header">
     <div>
-      <span class="research-kicker">Ongoing research</span>
+      <span class="research-kicker">Agentic AI · distributed execution · HPC</span>
       <h3 id="agentic-research-heading">Opportunistic execution of agentic workflows</h3>
       <p class="research-project-subtitle">Distributed execution on intermittently available HPC resources</p>
     </div>
   </div>
   <p>Unlike standalone inference requests, agentic workflows can involve multiple dependent stages of model inference and tool execution, with intermediate state carried between stages. On batch-scheduled supercomputers, temporarily idle resources offer additional execution capacity, but may be reclaimed before a workflow completes.</p>
-  <p>My ongoing research investigates how workflow dependencies, intermediate state and heterogeneous computational demands influence scheduling on transient resources. I am interested in how execution can adapt to changes in available capacity, and how intermediate state can be preserved so that work can resume when resources are reclaimed.</p>
-</section>
-
-<h2 class="research-section-title">Selected research projects</h2>
+  <p>This ongoing work investigates how workflow dependencies, intermediate state and heterogeneous computational demands influence scheduling on transient resources, with an emphasis on adapting execution to changing capacity and preserving intermediate state so that work can resume after resources are reclaimed.</p>
+</div>
 
 <div class="research-project">
   <div class="research-project-header">
