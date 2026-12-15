@@ -12,21 +12,13 @@ My research focuses on the execution and resource-management infrastructure unde
 <section class="research-project research-ongoing" aria-labelledby="agentic-research-heading">
   <div class="research-project-header">
     <div>
-      <span class="research-kicker">Ongoing research · Agentic AI · HPC</span>
-      <h3 id="agentic-research-heading">Distributed execution systems for agentic AI</h3>
-      <p class="research-project-subtitle">Opportunistic execution of stateful AI workflows on temporarily idle supercomputing resources</p>
+      <span class="research-kicker">Ongoing research</span>
+      <h3 id="agentic-research-heading">Opportunistic execution of agentic workflows</h3>
+      <p class="research-project-subtitle">Distributed execution on intermittently available HPC resources</p>
     </div>
   </div>
-  <p>Agentic workloads extend beyond individual model inference requests: they can involve iterative reasoning, tool execution, stateful interactions and dependent computation stages. These workloads raise new systems questions when deployed on batch-scheduled HPC infrastructure, where unused resources may be available intermittently and reclaimed by queued jobs.</p>
-  <p>My ongoing research explores how distributed execution architectures can exploit this transient capacity while accommodating workflow dependencies, changing resource availability and heterogeneous execution requirements. I am particularly interested in scheduling across inference and tool-execution stages, preserving workflow state across worker lifetimes, and adapting execution to resource reclamation.</p>
-  <div class="research-questions">
-    <div><strong>Execution &amp; scheduling</strong><span>How should dependent workflow stages be placed and scheduled as resources become available?</span></div>
-    <div><strong>State &amp; resilience</strong><span>How can useful intermediate state survive worker removal and execution resume elsewhere?</span></div>
-    <div><strong>Resource efficiency</strong><span>How can fragmented capacity be exploited while respecting primary HPC workloads?</span></div>
-  </div>
-  <div class="research-tags">
-    <span>agentic workflows</span><span>elastic execution</span><span>distributed scheduling</span><span>state management</span><span>HPC</span>
-  </div>
+  <p>Unlike standalone inference requests, agentic workflows can involve multiple dependent stages of model inference and tool execution, with intermediate state carried between stages. On batch-scheduled supercomputers, temporarily idle resources offer additional execution capacity, but may be reclaimed before a workflow completes.</p>
+  <p>My ongoing research investigates how workflow dependencies, intermediate state and heterogeneous computational demands influence scheduling on transient resources. I am interested in how execution can adapt to changes in available capacity, and how intermediate state can be preserved so that work can resume when resources are reclaimed.</p>
 </section>
 
 <h2 class="research-section-title">Selected research projects</h2>
