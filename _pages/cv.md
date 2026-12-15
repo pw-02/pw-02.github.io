@@ -2,7 +2,8 @@
 layout: cv
 permalink: /cv/
 title: cv
-nav: true
+nav: false
+published: false
 nav_order: 4
 description:
 ---
