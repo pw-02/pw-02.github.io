@@ -23,24 +23,36 @@ My research investigates the systems-level bottlenecks that constrain modern AI 
 
 I design and build systems that rethink how computation, memory, and accelerator resources are organised, scheduled, and shared. My work spans elastic LLM serving, shared training data infrastructure, and scalable cryptographic proof generation for machine learning.
 
-I am particularly interested in emerging infrastructure challenges in agentic AI, stateful inference, and heterogeneous computing environments.
+My current focus is on execution systems for stateful AI workloads, including how multi-stage agentic workflows can exploit transient resources in shared HPC environments.
 
-## Current research
-
-<div class="home-focus-grid">
-  <div class="home-focus-item">
-    <h3>LLM serving &amp; inference systems</h3>
-    <p>Elastic inference runtimes, prefill–decode disaggregation, KV-cache management, and opportunistic accelerator scheduling under dynamic resource availability.</p>
+<section class="research-directions" aria-labelledby="research-directions-heading">
+  <div class="research-directions-heading">
+    <div>
+      <span class="research-kicker">Research agenda</span>
+      <h2 id="research-directions-heading">Current research</h2>
+    </div>
+    <a href="{{ '/research/' | relative_url }}">Explore research &rarr;</a>
   </div>
-
-  <div class="home-focus-item">
-    <h3>Distributed ML infrastructure</h3>
-    <p>Resource contention, data-path optimisation, shared execution pipelines, adaptive scheduling, and accelerator utilisation.</p>
+  <div class="home-focus-grid">
+    <div class="home-focus-item home-focus-featured">
+      <span class="research-kicker">01 / Ongoing direction</span>
+      <h3>Distributed systems for agentic AI on HPC</h3>
+      <p>Exploring how stateful, multi-stage agentic workflows can execute on temporarily idle HPC resources. Key questions include dependency-aware scheduling, elastic execution, state persistence and recovery when compute capacity is reclaimed.</p>
+    </div>
+    <div class="home-focus-item">
+      <span class="research-kicker">02 / Inference</span>
+      <h3>Elastic LLM serving</h3>
+      <p>Prefill–decode disaggregation, KV-cache management, and dynamic accelerator allocation under fluctuating demand and fragmented GPU capacity.</p>
+    </div>
+    <div class="home-focus-item">
+      <span class="research-kicker">03 / Training</span>
+      <h3>Distributed ML infrastructure</h3>
+      <p>Shared data paths, online resource profiling, mini-batch reuse and contention-aware scheduling to improve accelerator utilisation.</p>
+    </div>
+    <div class="home-focus-item">
+      <span class="research-kicker">04 / Verifiable computation</span>
+      <h3>Efficient zero-knowledge ML</h3>
+      <p>Computational graph partitioning, arithmetic circuit decomposition and the computation–memory trade-offs of cryptographic proof generation.</p>
+    </div>
   </div>
-
-  <div class="home-focus-item">
-    <h3>Verifiable computation</h3>
-    <p>Computational graph partitioning, arithmetic circuit decomposition, prover memory requirements, and resource-efficient zero-knowledge machine learning.</p>
-  </div>
-</div>
-
+</section>
