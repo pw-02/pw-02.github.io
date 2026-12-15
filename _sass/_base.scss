@@ -1182,8 +1182,8 @@ body {
 .profile {
   img {
     width: 180px;
-    height: 180px;
-    object-fit: cover;
+    height: auto;
+    object-fit: contain;
     border-radius: 14px;
   }
 }
@@ -1770,10 +1770,10 @@ body:has(.research-project) .post-header, body:has(.publication-entry) .post-hea
 body:has(.research-project) .post-header .post-title, body:has(.publication-entry) .post-header .post-title { text-transform: capitalize; font-size: clamp(2.3rem, 4.5vw, 3.3rem); }
 .post article p { margin-bottom: 1.15rem; }
 .profile.float-right { margin-bottom: 1.5rem; }
-.profile img { border-radius: 12px !important; box-shadow: none !important; border: 1px solid var(--global-divider-color); }
+.profile img { border-radius: 10px !important; box-shadow: 0 3px 14px rgba(0, 0, 0, 0.07) !important; border: 1px solid var(--global-divider-color); max-width: 100%; height: auto; object-fit: contain; }
 @media (min-width: 768px) {
-  .profile.float-right { width: 220px; margin-left: 2.5rem; }
-  .profile img { width: 220px; height: 240px; }
+  .profile.float-right { width: 216px; margin: 0.25rem 0 1.5rem 2.25rem; }
+  .profile img { width: 100%; height: auto; }
 }
 .post article > h2, .post article .clearfix > h2 {
   margin: 2.75rem 0 1.15rem;
@@ -1817,7 +1817,7 @@ footer.sticky-bottom .container { color: var(--global-text-color-light); }
   body .container { padding-left: 20px; padding-right: 20px; }
   body .container[role="main"] { padding-top: 34px; padding-bottom: 36px; }
   .post-header .post-title { font-size: 2.55rem; }
-  .profile img { width: 160px; height: 175px; }
+  .profile img { width: 170px; height: auto; }
   .research-project-header h3 { font-size: 1.65rem; }
   #navbar .nav-link { padding: 0.6rem 0; }
 }
